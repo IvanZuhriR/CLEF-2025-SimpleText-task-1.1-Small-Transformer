@@ -121,4 +121,3 @@ Letakkan notebook dan folder `data/` dalam satu folder, lalu jalankan semua cell
 ## Referensi
 
 - CLEF 2025 SimpleText, Task 1.1: https://www.codabench.org/competitions/8400/
-- Laporan akhir: lihat `FinalReport_IEEE_final_v2.pdf`.
